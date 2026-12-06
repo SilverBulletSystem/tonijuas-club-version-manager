@@ -1,11 +1,9 @@
-{ 
-    "esquema": 1, 
-    "android": { 
-        "compraHabilitada": false,
-        "brisca4PlayersHabilitado": true 
-    }, 
-    "ios": { 
-        "compraHabilitada": false,
-        "brisca4PlayersHabilitado": true 
-    } 
+{
+    "esquema": 1,
+    "android": {
+        "compraHabilitada": false
+    },
+    "ios": {
+        "compraHabilitada": false
+    }
 }
