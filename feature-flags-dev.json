@@ -1,9 +1,9 @@
 {
     "esquema": 1,
     "android": {
-        "compraHabilitada": true
+        "compraHabilitada": false
     },
     "ios": {
-        "compraHabilitada": true
+        "compraHabilitada": false
     }
 }
