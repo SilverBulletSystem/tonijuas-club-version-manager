@@ -2,8 +2,14 @@
     "eschema": 1,
     "android": {
         "versionMinima" : "0.36.0",
-        "ultimaVersion" : "0.36.0",
-        "novedades" : []
+        "ultimaVersion" : "0.81.1",
+        "novedades" : [
+            "Nuevo: Brisca de a tres (Trío)",
+            "Nuevo: 2 vs 2, juega en pareja con un compañero",
+            "Juega sin cuenta, solo con tu nick",
+            "Detalle de jugadas: revisa cada baza de tu partida",
+            "Tu ayudante te aconseja cómo jugar mejor"
+        ]
     },
     "ios": {
         "versionMinima" : "0.24.0",
